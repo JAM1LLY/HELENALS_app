@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp"
+    android:padding="14dp"
+    android:elevation="4dp"
+    android:radius="12dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- BORDA VERMELHA NA ESQUERDA -->
+        <View
+            android:layout_width="4dp"
+            android:layout_height="match_parent"
+            android:background="#D32F2F"
+            android:layout_alignParentStart="true"/>
+
+        <!-- ÍCONE DE LIXEIRA -->
+        <ImageView
+            android:id="@+id/btnDelete"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@drawable/ic_delete"
+            android:layout_alignParentEnd="true"
+            android:backgroundTint="#D32F2F"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="4dp" />
+
+
+
+        <!-- TÍTULO -->
+        <TextView
+            android:id="@+id/txtNome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Avenida Brasil"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#0D47A1"
+            android:layout_marginStart="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- INFO -->
+        <LinearLayout
+            android:id="@+id/infoContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_below="@id/txtNome"
+            android:layout_marginStart="12dp">
+
+            <!-- Anos -->
+            <TextView
+                android:id="@+id/txtInfo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lançada: 2012 | Vista: 2013"
+                android:textSize="14sp"/>
+
+            <!-- Favorito -->
+            <TextView
+                android:id="@+id/txtFavorito"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Favorito: Carminha"
+                android:textSize="14sp"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <!-- BADGE DA NOTA -->
+        <TextView
+            android:id="@+id/txtNota"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nota: 10"
+            android:textSize="13sp"
+            android:background="#FFF9C4"
+            android:padding="6dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginStart="12dp"
+            android:layout_below="@id/infoContainer"/>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

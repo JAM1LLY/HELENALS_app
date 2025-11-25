@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.HELENALS" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Aqui você pode colocar cores personalizadas depois -->
+        <!-- Exemplo:
+        <item name="colorPrimary">@color/meu_primary</item>
+        -->
+    </style>
+
+    <style name="Theme.HELENALS" parent="Base.Theme.HELENALS" />
+
+</resources>

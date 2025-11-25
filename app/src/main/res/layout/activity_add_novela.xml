@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- HEADER -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Registrar Novela"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#0D47A1"
+            android:layout_marginBottom="24dp" />
+
+        <!-- CAMPO NOME -->
+        <EditText
+            android:id="@+id/editNome"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Nome da novela"
+            android:background="@android:drawable/edit_text"
+            android:padding="12dp"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- CAMPO ANO LANÇAMENTO -->
+        <EditText
+            android:id="@+id/editAnoLancamento"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Ano de lançamento"
+            android:inputType="number"
+            android:background="@android:drawable/edit_text"
+            android:padding="12dp"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- CAMPO ANO VISTA -->
+        <EditText
+            android:id="@+id/editAnoVista"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Ano que você assistiu"
+            android:inputType="number"
+            android:background="@android:drawable/edit_text"
+            android:padding="12dp"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- CAMPO AUTOR -->
+        <EditText
+            android:id="@+id/editAutor"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Autor"
+            android:inputType="text"
+            android:background="@android:drawable/edit_text"
+            android:padding="12dp"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- CAMPO PERSONAGEM FAVORITO -->
+        <EditText
+            android:id="@+id/editPersonagem"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Personagem favorito"
+            android:inputType="text"
+            android:background="@android:drawable/edit_text"
+            android:padding="12dp"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- CAMPO NOTA -->
+        <EditText
+            android:id="@+id/editNota"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Nota (0 a 10)"
+            android:inputType="numberDecimal"
+            android:background="@android:drawable/edit_text"
+            android:padding="12dp"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btnSalvar"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="SALVAR NOVELA"
+            android:background="#B71C1C"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:padding="8dp" />
+
+    </LinearLayout>
+
+</ScrollView>
