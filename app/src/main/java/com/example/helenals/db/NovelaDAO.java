@@ -29,7 +29,7 @@ public class NovelaDAO {
         cv.put("favorito", novela.getFavorito());   // <-- FALTAVA!
         cv.put("nota", novela.getNota());
 
-        return db.insert("novela", null, cv);
+        return db.insert("Novela", null, cv);
     }
 
     // SELECT ------------------------------------------------------

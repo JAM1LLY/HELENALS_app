@@ -5,7 +5,7 @@ public class Novela {
     private String nome;
     private int anoLancamento;
     private int anoVista;
-    private String autor;        // <-- ADICIONADO
+    private String autor;
     private String favorito;
     private double nota;
 
